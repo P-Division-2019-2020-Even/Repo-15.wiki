@@ -4,4 +4,6 @@
 
 ## **Problem Definition V1.3**
 
-DESIGN A DISC THROWING MACHINE is a user friendly semi-automatic machine with accurate speed and distance.The machine should be size of 4ftx4ft and the budget should not exceed Rs.3000.The machine should be able to throw the discs at varying speed so that the distance travelled by the disc varies.The machine should be able to dispense 8 discs per minute.
+DESIGN A DISC THROWING MACHINE is a user friendly semi-automatic machine with accurate speed and distance.The machine should be size of 4'x4' and the budget should not exceed Rs.3000.The machine should be able to throw the discs at varying speed so that the distance travelled by the disc varies.The machine should be able to dispense 8 discs per minute.
+
+# 1. Problem Definition
