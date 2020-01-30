@@ -12,6 +12,7 @@ DESIGN A DISC THROWING MACHINE is a user friendly semi-automatic machine with ac
 ## 1.1 Question and Answers
 
 
+![Table 1. Questions and Answers](https://github.com/P-Division-2019-2020-Even/Repo-15/blob/master/SmartSelect_20200130-125523_Office%20Mobile.jpg)
 
 
 
