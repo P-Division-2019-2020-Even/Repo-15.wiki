@@ -22,6 +22,16 @@ DESIGN A DISC THROWING MACHINE is a user friendly semi-automatic machine with ac
 
 Step 1: Prepare a list of design objectives
 
+![Table 3: Objectives Identified](https://github.com/P-Division-2019-2020-Even/Repo-15/blob/master/table%203.png)
+
+***
+ **_Problem Definition Version 1.1:_**  Design a manual disc throwing machine, which is highly safe, it should be 
+ portable and good looking.  
+
+## 1.4 Identifying Constraints
+                                                                               
+Step 1: Prepare a list of design constraints
+
 
 
 
