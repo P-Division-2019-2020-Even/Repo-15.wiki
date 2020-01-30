@@ -26,6 +26,8 @@ Step 1: Prepare a list of design objectives
                                                                                
 Step 1: Prepare a list of design constraints
 
+![Table 4: Identifying Condtraints](https://github.com/P-Division-2019-2020-Even/Repo-15/blob/master/table%204.docx)
+
 
 
 
