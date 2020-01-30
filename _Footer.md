@@ -20,6 +20,11 @@ DESIGN A DISC THROWING MACHINE is a user friendly semi-automatic machine with ac
 
 ## 1.3  Identifying Client's Objectives 
 
+Step 1: Prepare a list of design objectives
+
+
+
+
 
 
 
