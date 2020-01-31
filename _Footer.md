@@ -36,6 +36,13 @@ per minute, budget to build should not exceed Rs.3000 and should work for a 3hrs
 Step 1: Prepare a list of design functions
 
 
+![table 5](https://user-images.githubusercontent.com/59959072/73525745-cbb7d780-4435-11ea-8537-d81626ac1ea2.png)
+
+**_Problem Definition Version 1.3_**: Design a manual disc throwing machine, which is highly safe, it should be 
+portable and good looking. Machine should not exceed the volume of 4 cubic feets, should be able to throw 10 to 12 discs 
+per minute, budget to build should not exceed Rs.3000 and should work for a 3 hrs. Machine should indicate insertion, ejection of disc and process completion, machine should indicate tho count of discs thrown.
+
+
 
 
 
