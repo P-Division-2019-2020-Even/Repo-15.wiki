@@ -28,6 +28,16 @@ Step 1: Prepare a list of design constraints
 
 ![Table 4:Identifying Constraints ](https://github.com/P-Division-2019-2020-Even/Repo-15/blob/master/Table%204.png)
 
+**_Problem Definition Version 1.2:_**  Design a manual disc throwing machine, which is highly safe, it should be 
+portable and good looking. Machine should not exceed the volume of 4 cubic feets, should be able to throw 10 to 12 discs 
+per minute, budget to build should not exceed Rs.3000 and should work for a 3hrs.
+
+## 1.5 Establish Functions 
+Step 1: Prepare a list of design functions
+
+
+
+
 
 
 
