@@ -1,4 +1,6 @@
-Welcome to the Repo-15 wiki!
+## Welcome to the TEAM 15 wiki
+
+#  KLE TECHNOLOGICAL UNIVERSITY
 
 1. Vanshi Ellur (1656)
 2. Divya Kembhavimath (1622)
